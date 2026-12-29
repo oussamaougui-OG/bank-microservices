@@ -17,6 +17,10 @@ spring:
               uri: lb://ebank-service
               predicates:
                 - Path=/api/accounts/**
+            - id: ai-agent
+              uri: lb://ai-agent
+              predicates:
+                - Path=/chat/**
 
 eureka:
   client:
